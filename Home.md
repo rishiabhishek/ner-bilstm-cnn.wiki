@@ -12,7 +12,7 @@
 	 2.2. http://nlp.stanford.edu/projects/glove/ <br />
 	 2.3. https://code.google.com/p/word2vec/ <br />
 	
- 3. **Character Embeddings** : The character set includes all unique characters in the CoNLL-2003 dataset plus the special tokens PADDING and UNKNOWN. The PADDING token is used for the CNN, and the UNKNOWN token is used for all other characters.
+ 3. **Character Embeddings** : The character set includes all unique characters in the CoNLL-2003 dataset plus the special tokens PADDING and UNKNOWN.
  4. **Additional Word-level Features**<br />
 	 4.1. **Capitalization Feature** : allCaps, upperInitial, lowercase, mixedCaps, noinfo<br />
 	 4.2. **Lexicons** *(Not Used)*<br />
