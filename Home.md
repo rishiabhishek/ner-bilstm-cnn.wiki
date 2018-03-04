@@ -17,7 +17,7 @@
 	 4.1. **Capitalization Feature** : allCaps, upperInitial, lowercase, mixedCaps, noinfo<br />
 	 4.2. **Lexicons** *(Not Used)*<br />
  5. **Character-level Features** : A lookup table was used to output a 4-dimensional vector representing the type of the character (upper case, lower case, punctuation, other).
-
+ 6. **POS Features** : POS for each word.
     
 
 
